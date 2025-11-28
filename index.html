@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <style>
+        * {
+            margin: 0;
+        }
+
+        .m1 {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            background-color: #d87606;
+            padding: 10px;
+        }
+
+        ul {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+
+        .m2 {
+            padding: 100px;
+            background-image: url(Cup\ of\ Coffee.png);
+            padding-bottom: 200px;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        .text {
+            color: #f0e6d4;
+            padding: 3px;
+        }
+
+        .b1 {
+            background-color: #dfd1b7;
+            border: none;
+            padding: 8px;
+            border-radius: 20px;
+            margin-top: 5px;
+        }
+
+        .b1:hover {
+            background-color: #d87606;
+        }
+
+        .m3 {
+            text-align: center;
+            background-color: #f5eadd;
+            padding-bottom: 50px;
+        }
+
+        .ms3 {
+            display: flex;
+            gap: 20px;
+            margin-top: 10px;
+            width: 90%;
+            margin-left: 50px;
+
+        }
+
+        .i1 {
+            background: linear-gradient(to top, rgb(123, 85, 2), rgb(243, 163, 2));
+            font-size: 1.5rem;
+            padding: 10px;
+            border-radius: 30px;
+        }
+
+        .head {
+            margin-top: 10px;
+        }
+
+        .d1 {
+            margin-top: 20px;
+            padding: 3px;
+        }
+
+        .d2 {
+            margin-top: 20px;
+            border-left: solid brown;
+            padding: 3px;
+        }
+
+        .m4 {
+            display: flex;
+        }
+
+        .d3 {
+            background-color: #2e2001;
+            display: flex;
+            width: 100%;
+        }
+
+        .d4 img {
+            width: 85%;
+            height: 100%;
+            margin-left: 75px;
+        }
+
+        .d6 {
+            padding: 50px;
+            padding-top: 90px;
+
+        }
+
+        .d5 {
+            background-color: #f5d1a9;
+            padding: 50px;
+            padding-top: 90px;
+            text-align: center;
+
+        }
+
+        .b2 {
+            background-color: #2e2001;
+            color: white;
+            border: none;
+            padding: 8px;
+            border-radius: 20px;
+            margin-top: 5px;
+        }
+
+        .b2:hover {
+            background-color: #dfd1b7;
+        }
+
+        .m5 {
+            display: flex;
+            background-color: #f5eadd;
+            width: 100%;
+            justify-content: center;
+        }
+
+        .d7 {
+            padding: 30px;
+            text-align: unset;
+        }
+
+        .d8 {
+            display: flex;
+            margin-left: 50px;
+            padding: 10px;
+        }
+
+        .d9 img {
+            width: 60%;
+            border-radius: 20%;
+        }
+
+        .d10 {
+            text-align: center;
+        }
+
+        .p1 {
+            color: #d87606;
+        }
+
+        .p2 {
+            padding-top: 15px;
+            padding-bottom: 15px;
+        }
+
+        .m6 {
+            background: url(coffee2.avif);
+            padding: 100px;
+            background-repeat: no-repeat;
+            background-size: cover;
+            padding-bottom: 80px;
+        }
+
+        .m7 {
+            display: flex;
+        }
+
+        .d10 {
+            display: flex;
+            margin-top: 50px;
+        }
+
+        .d11 img {
+            padding: 10px;
+            width: 30%;
+            border-radius: 100px;
+        }
+
+        .d12 {
+            padding: 5%;
+            text-align: left;
+        }
+
+        .d13 {
+            display: flex;
+            border-left: solid #2e2001;
+            margin-top: 50px;
+        }
+
+        .m8 {
+            display: flex;
+            background-color: #2e2001;
+            gap: 50vh;
+            padding: 20px;
+            justify-content: center;
+        }
+
+        .i2 {
+            font-size: 1.5rem;
+            padding: 5px;
+            margin-top: 20px;
+            background-color: #dfd1b7;
+            border-radius: 40px;
+        }
+
+        .i2:hover {
+            background-color: #d87606;
+        }
+
+        .b3 {
+            background-color: #d87606;
+            color: white;
+            border: none;
+            padding: 8px;
+            border-radius: 20px;
+            margin-top: 5px;
+        }
+
+        .b3:hover {
+            background-color: #473a21;
+            color: #dfd1b7;
+        }
+
+        .b4 {
+            background-color: #dfd1b7;
+            border: none;
+            padding: 8px;
+            border-radius: 20px;
+            margin-top: 5px;
+        }
+
+        .b4:hover {
+            background-color: #473a21;
+            color: #dfd1b7;
+        }
+
+        /* =============================== */
+        /*        RESPONSIVE 800px        */
+        /* =============================== */
+
+        @media screen and (max-width: 800px) {
+
+            .m1 {
+                flex-direction: column;
+                text-align: center;
+                gap: 10px;
+            }
+
+            ul {
+                flex-direction: row;
+                justify-content: center;
+            }
+
+            .m2 {
+                padding: 50px;
+                padding-bottom: 100px;
+                text-align: center;
+            }
+
+            .ms3 {
+                flex-wrap: wrap;
+                margin-left: 0;
+                justify-content: center;
+            }
+
+            .m4 {
+                flex-direction: column;
+            }
+
+            .d3,
+            .d5 {
+                width: 100%;
+            }
+
+            .d4 img {
+                width: 100%;
+                margin-left: 0;
+            }
+
+            .m5 {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .d8 {
+                flex-wrap: wrap;
+                justify-content: center;
+                margin-left: 0;
+            }
+
+            .m7 {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .d13 {
+                border-left: none;
+                border-top: solid #2e2001;
+            }
+
+            .m8 {
+                flex-direction: column;
+                gap: 20px;
+                text-align: center;
+            }
+        }
+
+        /* =============================== */
+        /*        RESPONSIVE 400px        */
+        /* =============================== */
+
+        @media screen and (max-width: 400px) {
+
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            .m1 h1 {
+                font-size: 1.3rem;
+            }
+
+            ul {
+                flex-direction: column;
+                padding: 0;
+            }
+
+            .m2 {
+                padding: 30px;
+            }
+
+            .b1,
+            .b2,
+            .b3,
+            .b4 {
+                padding: 6px 12px;
+                font-size: 0.8rem;
+            }
+
+            .ms3 {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .d4 img {
+                width: 100%;
+            }
+
+            .d8 {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .d9 img {
+                width: 80%;
+            }
+
+            .m6 {
+                padding: 50px 20px;
+            }
+
+            .d10,
+            .d13 {
+                flex-direction: column;
+                text-align: center;
+                border-left: none;
+            }
+
+            .d11 img {
+                width: 50%;
+            }
+
+            .m8 {
+                padding: 15px;
+                gap: 10px;
+            }
+
+            .i2 {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="m1">
+        <h1>Coffee</h1>
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </div>
+
+    <div class="m2">
+        <h1 class="text">Savor the Perfect</h1>
+        <h1 class="text">Brew!</h1>
+        <p class="text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis, </p>
+        <p class="text">Lorem ipsum dolor sit amet consectetur, </p>
+        <button class="b1">Latte</button>
+        <button class="b1">Espreso</button>
+    </div>
+
+    <div class="m3">
+        <h1>Features</h1>
+        <div class="ms3">
+            <div class="d1">
+                <i class="bi bi-cup-hot-fill i1"></i>
+                <h3 class="head">Eaprresso</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas eaque accusamus itaque quis.</p>
+            </div>
+            <div class="d2">
+                <i class="bi bi-cup-hot-fill i1"></i>
+                <h3 class="head">Latte</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim cumque, illo sint et quia saep</p>
+            </div>
+            <div class="d2">
+                <i class="bi bi-cup-hot-fill i1"></i>
+                <h3 class="head">Cold Coffee</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas eaque accusamus itaque quis.</p>
+            </div>
+            <div class="d2">
+                <i class="bi bi-cup-hot-fill i1"></i>
+                <h3 class="head">Ice Coffee</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro natus reprehenderit odit</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="m4">
+        <div class="d3">
+            <div class="d6">
+                <h1 class="text">Why Choose</h1>
+                <h1 class="text">Us?</h1>
+                <p class="text">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+                <button class="b1">Contact</button>
+            </div>
+            <div class="d4">
+                <img src="coffee.jpg" alt="">
+            </div>
+        </div>
+
+        <div class="d5">
+            <h5>Lorem ipsum dolor</h5>
+            <h1>200 of from - 10 am</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            <button class="b2">Order From Us</button>
+        </div>
+    </div>
+
+    <div class="m5">
+        <div class="d7">
+            <p class="p1">Lorem ipsum dolor sit </p>
+            <h1>Morning Happy -</h1>
+            <p class="p2">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            <button class="b1">Lorem ipsum</button>
+            <button class="b2">consectet</button>
+        </div>
+
+        <div>
+            <div class="d10">
+                <h1>Visit Us Today</h1>
+            </div>
+            <div class="d8">
+                <div class="d9">
+                    <img src="latte.jpg" alt="">
+                    <p><span>Latte :</span> for a fresh start</p>
+                    <p><span>Time :</span>10 min</p>
+                </div>
+                <div class="d9">
+                    <img src="ice coffee.jpg" alt="">
+                    <p><span>Ice Coffee :</span>for the cool down </p>
+                    <p><span>Time :</span>13 min</p>
+                </div>
+                <div class="d9">
+                    <img src="mocha.jpg" alt="">
+                    <p><span>Mocha :</span>The hype of the day </p>
+                    <p><span>Time :</span>15 min</p>
+                </div>
+                <div class="d9">
+                    <img src="espresso.jpg" alt="">
+                    <p><span>Espresso :</span>The start</p>
+                    <p><span>Time :</span>10 min</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="m6">
+        <h1 class="text">With Your Hours</h1>
+        <p class="text">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+        <button class="b2">consectetur</button>
+    </div>
+
+    <div class="m7">
+        <div class="d10">
+            <div class="d11">
+                <img src="men4.jpg" alt="">
+            </div>
+            <div class="d12">
+                <h3>consectetur</h3>
+                <p>Lorem ipsum dolor sit amet.</p>
+            </div>
+        </div>
+
+        <div class="d13">
+            <div class="d11">
+                <img src="men5.jpg" alt="">
+            </div>
+            <div class="d12">
+                <h3>perspiciatis</h3>
+                <p>Lorem ipsum dolor sit amet.</p>
+            </div>
+        </div>
+
+        <div class="d13">
+            <div class="d11">
+                <img src="men6.jpg" alt="">
+            </div>
+            <div class="d12">
+                <h3>Lorem</h3>
+                <p>Lorem ipsum dolor sit amet.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="m8">
+        <div class="d14">
+            <h3 class="text">Deserunt adipisicing</h3>
+            <p class="text">ipsum dolor sit amet</p>
+        </div>
+
+        <div class="d15">
+            <i class="bi bi-facebook i2"></i>
+            <i class="bi bi-instagram i2"></i>
+            <i class="bi bi-threads i2"></i>
+            <i class="bi bi-twitter-x i2"></i>
+        </div>
+
+        <div class="d16">
+            <button class="b4">adipisicing</button>
+            <button class="b3">Deserunt</button>
+        </div>
+    </div>
+
+</body>
+
+</html>
